@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Final Push — Mt. Audubon (Prototype)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="uiRoot">
+    <canvas id="game" width="320" height="192" aria-label="Final Push game canvas"></canvas>
+
+    <!-- Touch Controls (always present) -->
+    <div id="dpad" class="control">
+      <div class="pad"></div>
+      <div class="hint">D-PAD</div>
+    </div>
+    <button id="jumpBtn" class="control">JUMP</button>
+
+    <!-- Overlays -->
+    <div id="banner" class="banner hidden"></div>
+    <div id="overlay" class="overlay hidden">
+      <div class="overlayCard">
+        <div id="overlayTitle" class="overlayTitle">You have been conquered by the mountain!</div>
+        <button id="tryAgain" class="overlayBtn">Try Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
